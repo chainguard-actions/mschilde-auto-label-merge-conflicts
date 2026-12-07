@@ -4,8 +4,13 @@
   "version": "v2.0",
   "commit_sha": "5981f8933e92b78098af86b9e33fe0871cc7a3be",
   "url": "https://github.com/mschilde/auto-label-merge-conflicts",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/mschilde/auto-label-merge-conflicts/v2.0/sha256-d0b16a123697866a640856fedf1af06e1a5e2b3c99ff6678e179f6deb8f94c4f.tar.gz",
+    "sha256": "d0b16a123697866a640856fedf1af06e1a5e2b3c99ff6678e179f6deb8f94c4f",
+    "size_bytes": 2125
+  }
 }
